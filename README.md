@@ -30,6 +30,32 @@ My work explores the integration of connected sensing, edge computing, AI-enable
 - **IoT industrial energy management:** Real-time load monitoring, automated energy auditing and fault assessment.
 - **AI for industrial energy management:** Research into AI-enabled architectures, optimization and intelligent decision-making.
 
+## Models and methods
+
+### Forecasting and machine learning
+- **PSO–CEEMDAN–GRU:** hybrid time-series forecasting for standalone solar microgrids.
+- **Isolation Forest:** anomaly / health scoring used in the industrial AHU manuscript's assessment workflow.
+- **ExtraTrees:** independent surrogate model used in actuator-effect identifiability checks.
+
+### Energy optimisation and robust control
+- **Reserve-aware AHU optimisation:** fan-speed and supply-air-temperature optimisation with comfort, ventilation and reserve accounting.
+- **BESS–HVAC co-design:** local-primary battery response combined with delay-constrained HVAC flexibility and a robust delay-margin certificate.
+- **Mathematical optimisation and frequency-aware scheduling:** resource dispatch, reserve and storage scheduling under system constraints.
+- **Model predictive control (MPC):** reviewed for constrained load-frequency control and energy management under forecast and storage constraints.
+
+### Microgrid frequency-control models
+- Swing-equation frequency dynamics, droop control and load-frequency control / automatic generation control.
+- Virtual inertia, virtual synchronous generator (VSG) and grid-forming converter approaches.
+- Battery SOC-aware frequency regulation and recovery.
+- Renewable de-loading and flexible-load response, including HVAC demand flexibility.
+- Fuzzy / PSO controller tuning and reinforcement-learning approaches (deep and multi-agent RL) are included as methods reviewed in the microgrid chapter, not asserted as deployed implementations.
+
+## Google Colab notebooks
+
+Most research code is developed or executed in Google Colab. The portfolio includes a [notebook index](notebooks/README.md) covering forecasting, optimisation, microgrid frequency simulation, battery control and industrial IoT analytics. [Open Google Colab](https://colab.research.google.com/).
+
+Direct notebook links will be added once the corresponding notebooks are shared or published.
+
 ## Technical areas
 
 Python · MATLAB · C/C++ · ESP32 · Arduino · Raspberry Pi · IoT · Edge computing · Embedded systems · Machine learning · Digital twins · Energy monitoring
