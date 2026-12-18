@@ -21,7 +21,7 @@ My work explores the integration of connected sensing, edge computing, AI-enable
 2. **Low-Cost Dual-Factor Programmable Circuit Breaker for Demand-Response Load Management in Industrial Microgrids.** *Electric Power Systems Research*, vol. 254, p. 112705, May 2026. [DOI](https://doi.org/10.1016/j.epsr.2025.112705)
 3. **A Hybrid PSO-CEEMDAN-GRU Framework for Short-Term Load Forecasting in Standalone Solar Microgrids: A Case Study in Nigeria.** *IET Renewable Power Generation*, vol. 20, no. 1, Jan. 2026, e70377. [DOI](https://doi.org/10.1049/rpg2.70377)
 4. **Optimisation Techniques for Off-Grid Hybrid Renewable Energy Systems with Hydrogen Storage: A Systematic Review.** *IET Renewable Power Generation*, vol. 20, no. 1, Jan. 2026, e70385. [DOI](https://doi.org/10.1049/rpg2.70385)
-5. **Artificial Intelligence for Autonomous Industrial Energy Management: A Systematic Review, Cross-Layer Framework, and Future Research Roadmap.** *Applied Energy*. Accepted for publication (status stated in supplied CV).
+5. **Artificial Intelligence for Autonomous Industrial Energy Management: A Systematic Review, Cross-Layer Framework, and Future Research Roadmap.** *Applied Energy*. Published.
 
 ## Selected projects
 
@@ -65,4 +65,4 @@ Python · MATLAB · C/C++ · ESP32 · Arduino · Raspberry Pi · IoT · Edge com
 
 *Engineering Intelligence. Connecting Things. Optimising Energy.*
 
-> This profile lists selected publications and projects. Project source code, datasets and supplementary materials will be added where available and appropriate for public release.
+> This profile lists selected publications and projects. Project source code, datasets and supplementary materials will be added where available and appropriate for public release. Full publication metadata for the Applied Energy article can be added when its DOI and final citation details are available.
