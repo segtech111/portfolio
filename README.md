@@ -18,7 +18,10 @@ My work explores the integration of connected sensing, edge computing, AI-enable
 ## Selected publications
 
 1. **An Edge-Based Framework for Automated Electrical Load Auditing, Fault Severity Assessment, and Real-Time Energy Management in SME Industrial Facilities.** *International Journal of Energy Research*, 2026. [DOI](https://doi.org/10.1155/er/5524900)
-2. **Low-Cost Dual-Factor Programmable Circuit Breaker for Demand-Response Load Management in Industrial Microgrids.** *Electric Power Systems Research*, vol. 254, 2026. [DOI](https://doi.org/10.1016/j.epsr.2025.112705)
+2. **Low-Cost Dual-Factor Programmable Circuit Breaker for Demand-Response Load Management in Industrial Microgrids.** *Electric Power Systems Research*, vol. 254, p. 112705, May 2026. [DOI](https://doi.org/10.1016/j.epsr.2025.112705)
+3. **A Hybrid PSO-CEEMDAN-GRU Framework for Short-Term Load Forecasting in Standalone Solar Microgrids: A Case Study in Nigeria.** *IET Renewable Power Generation*, vol. 20, no. 1, Jan. 2026, e70377. [DOI](https://doi.org/10.1049/rpg2.70377)
+4. **Optimisation Techniques for Off-Grid Hybrid Renewable Energy Systems with Hydrogen Storage: A Systematic Review.** *IET Renewable Power Generation*, vol. 20, no. 1, Jan. 2026, e70385. [DOI](https://doi.org/10.1049/rpg2.70385)
+5. **Artificial Intelligence for Autonomous Industrial Energy Management: A Systematic Review, Cross-Layer Framework, and Future Research Roadmap.** *Applied Energy*. Accepted for publication (status stated in supplied CV).
 
 ## Selected projects
 
@@ -34,7 +37,22 @@ Python · MATLAB · C/C++ · ESP32 · Arduino · Raspberry Pi · IoT · Edge com
 ## Education
 
 - **PhD Researcher**, Monash University Malaysia — Electrical and Robotics Engineering.
-- **B.Eng. Electrical and Electronics Engineering**, Federal University Oye-Ekiti, Nigeria — First Class Honours.
+- **B.Eng. Electrical and Electronics Engineering**, Federal University Oye-Ekiti, Nigeria (2018–2023) — First Class Honours; CGPA 4.67/5.00; Top 1%.
+- **Diploma in Electrical and Electronics Engineering**, Kwara State Polytechnic, Nigeria (2014–2016) — Upper Credit.
+
+## Research and professional experience
+
+- **Electrical and Robotics Engineering Lab, Monash University Malaysia** (2025–present): IoT energy-monitoring frameworks, industrial energy data evaluation, performance metrics and AI-assisted optimisation research.
+- **Transmission Company of Nigeria, Jebba Sub-region** (2024, NYSC): Exposure to grid operations, 330 kV switchyard and control-room systems, and 132/33 kV substation equipment.
+- **MASORK Engineering Services Ltd** (2022): Electrical service design documentation for residential, commercial and industrial projects.
+
+## Awards and certifications
+
+- Best Graduating Student in Electrical and Electronics Engineering, Federal University Oye-Ekiti.
+- Departmental Scholar of the Year, National Association of Electrical and Electronics Engineering, FUOYE.
+- Departmental Best Tutor, Federal University Oye-Ekiti.
+- Protection Relay Experiment Training.
+- MathWorks Training Service certificate.
 
 ## Links
 
