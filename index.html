@@ -3,70 +3,132 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Oladapo Olayinka Oluwasegun | Portfolio</title>
+  <meta name="description" content="Research portfolio of Oluwasegun O. Oladapo, PhD researcher in AI-enabled IoT, industrial energy management, edge computing and digital twins." />
+  <title>Oluwasegun O. Oladapo | Research & Engineering Portfolio</title>
   <style>
-    body { font-family: Arial, sans-serif; margin: 0; padding: 0; color: #333; background: #fff; }
-    header { background: #8B0000; color: #fff; text-align: center; padding: 40px 20px; }
-    header img { width: 200px; border-radius: 50%; border: 4px solid #fff; }
-    header h1 { margin: 20px 0 10px; font-size: 2em; }
-    header p { font-size: 1.1em; margin: 5px 0; }
-    nav { background: #111; color: #fff; text-align: center; padding: 10px; }
-    nav a { color: #fff; margin: 0 15px; text-decoration: none; }
-    section { max-width: 900px; margin: auto; padding: 40px 20px; }
-    h2 { color: #8B0000; }
-    .button { background: #8B0000; color: #fff; padding: 10px 20px; text-decoration: none; display: inline-block; margin: 10px 0; }
-    footer { background: #f4f4f4; text-align: center; padding: 20px; }
-    .social-icons a { margin: 0 10px; display: inline-block; color: #8B0000; text-decoration: none; font-size: 1.5em; }
+    :root { --ink:#172033; --muted:#5c667a; --accent:#8b1e2d; --accent2:#c58a45; --paper:#f6f7fa; --card:#fff; --line:#e5e8ef; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif; color:var(--ink); background:var(--paper); line-height:1.7; }
+    a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+    .hero { background:linear-gradient(125deg,#171d2d 0%,#2c3347 65%,#512632 100%); color:#fff; padding:76px 22px 68px; }
+    .wrap { width:min(1080px, calc(100% - 40px)); margin:auto; }
+    .hero-inner { display:grid; grid-template-columns:170px 1fr; gap:34px; align-items:center; }
+    .avatar { width:160px; height:160px; object-fit:cover; border-radius:24px; border:3px solid rgba(255,255,255,.7); box-shadow:0 14px 40px #0005; }
+    .eyebrow { color:#e5bd8b; text-transform:uppercase; letter-spacing:.16em; font-size:.76rem; font-weight:700; }
+    h1 { font-size:clamp(2rem,5vw,3.25rem); line-height:1.12; margin:10px 0 12px; letter-spacing:-.035em; }
+    .hero p { color:#e4e7ef; max-width:720px; margin:8px 0; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:24px; }
+    .btn { display:inline-block; padding:10px 17px; border-radius:8px; background:#fff; color:#20283a; font-weight:700; }
+    .btn.secondary { color:#fff; background:transparent; border:1px solid #ffffff80; }
+    nav { position:sticky; top:0; z-index:5; background:#fff; border-bottom:1px solid var(--line); }
+    nav .wrap { display:flex; gap:24px; overflow-x:auto; padding:13px 0; white-space:nowrap; }
+    nav a { color:#364056; font-size:.92rem; font-weight:650; }
+    main { padding:22px 0 60px; }
+    section { padding:34px 0 14px; scroll-margin-top:62px; }
+    .section-kicker { color:var(--accent); text-transform:uppercase; letter-spacing:.14em; font-size:.72rem; font-weight:800; }
+    h2 { font-size:1.75rem; letter-spacing:-.025em; margin:4px 0 18px; }
+    h3 { margin:0 0 8px; font-size:1.08rem; }
+    .intro { color:var(--muted); max-width:850px; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:21px; box-shadow:0 5px 18px #17203308; }
+    .card p { color:var(--muted); margin:7px 0 0; }
+    .tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+    .tag { background:#f1edf0; color:#642434; border-radius:999px; padding:4px 10px; font-size:.78rem; font-weight:650; }
+    .publication { margin-bottom:14px; }
+    .publication .meta { color:var(--muted); font-size:.9rem; margin:7px 0; }
+    .publication .doi { font-weight:700; }
+    ul.clean { padding-left:20px; margin:10px 0 0; color:var(--muted); }
+    .contact { background:#20283a; color:#fff; border-radius:16px; padding:26px; }
+    .contact p { color:#e1e5ee; }
+    footer { text-align:center; padding:28px 16px; color:#778094; font-size:.86rem; }
+    @media (max-width:700px) { .hero-inner { grid-template-columns:1fr; gap:18px; } .avatar { width:124px; height:124px; } .grid { grid-template-columns:1fr; } nav .wrap { gap:18px; } }
   </style>
 </head>
 <body>
-  <header>
-    <img src="profile.jpg" alt="Oladapo Olayinka Oluwasegun" />
-    <h1>Oladapo Olayinka Oluwasegun</h1>
-    <p>Industrial IoT Researcher | Smart Energy Systems | Digital Twins | AI & ML</p>
-    <p>Welcome to my professional space</p>
-    <a href="#contact" class="button">Contact Me</a>
-  </header>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#research">Research</a>
-    <a href="#projects">Projects</a>
-    <a href="#cv">CV</a>
-    <a href="#contact">Contact</a>
-  </nav>
-  <section id="about">
-    <h2>About Me</h2>
-    <p>I am a Master's student at Monash University Malaysia specializing in Industrial IoT, smart energy management, and intelligent algorithms. My goal is to bridge the gap between intelligent systems and industrial applications for a smarter, greener future.</p>
-  </section>
-  <section id="research">
-    <h2>Research & Publications</h2>
-    <h3>Energy-aware Industrial Control System</h3>
-    <p>This study explores IoT and intelligent algorithms to enhance energy efficiency, predictive maintenance, and automation. It provides a cross-layered analysis and maps out future research in edge AI and digital twins.</p>
-    <a href="#" class="button">View Full Manuscript</a>
-  </section>
-  <section id="projects">
-    <h2>Projects</h2>
-    <ul>
-      <li><strong>IoT-Based Energy Monitoring System:</strong> Prototype for real-time monitoring and optimization.</li>
-      <li><strong>Digital Twin for Predictive Maintenance:</strong> Conceptual model integrating ML for fault detection.</li>
-      <li><strong>Industrial Microgrid Control:</strong> Research on algorithms for distributed generation and storage.</li>
-    </ul>
-  </section>
-  <section id="cv">
-    <h2>CV</h2>
-    <p>Explore my full academic and professional background.</p>
-    <a href="#" class="button">Download CV (PDF)</a>
-  </section>
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Email: <a href="mailto:oluwasegun.oladapo@monash.edu">oluwasegun.oladapo@monash.edu</a></p>
-    <p>Phone: +60 11-1257 7534</p>
-    <div class="social-icons">
-      <a href="https://www.linkedin.com/in/oladapo-oluwasegun-235a291a5" target="_blank">LinkedIn</a>
+  <header class="hero">
+    <div class="wrap hero-inner">
+      <img class="avatar" src="profile.jpg" alt="Portrait of Oluwasegun O. Oladapo" />
+      <div>
+        <div class="eyebrow">Researcher · Electrical & Electronics Engineer</div>
+        <h1>Oluwasegun O. Oladapo</h1>
+        <p><strong>PhD Researcher, Monash University Malaysia</strong></p>
+        <p>AI-enabled IoT · Industrial Energy Management · Edge Computing · Smart Grids · Digital Twins</p>
+        <p>Developing connected, intelligent and practical engineering systems for more efficient and sustainable energy use.</p>
+        <div class="actions">
+          <a class="btn" href="#publications">Explore publications</a>
+          <a class="btn secondary" href="mailto:oluwasegun.oladapo@monash.edu">Contact me</a>
+        </div>
+      </div>
     </div>
-  </section>
-  <footer>
-    <p>&copy; 2025 Oladapo Olayinka Oluwasegun. All rights reserved.</p>
-  </footer>
+  </header>
+  <nav><div class="wrap">
+    <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#skills">Technical areas</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </div></nav>
+  <main class="wrap">
+    <section id="about">
+      <div class="section-kicker">Profile</div><h2>About me</h2>
+      <p class="intro">I am an Electrical and Electronics Engineer and PhD researcher in the Department of Electrical and Robotics Engineering at Monash University Malaysia. My doctoral research focuses on the design and implementation of real-time Internet of Things (IoT)-based energy management for industrial plants. I am interested in translating research into deployable systems through embedded sensing, edge intelligence, data-driven analysis and intelligent control.</p>
+    </section>
+    <section id="research">
+      <div class="section-kicker">What I work on</div><h2>Research interests</h2>
+      <div class="grid">
+        <article class="card"><h3>Industrial energy intelligence</h3><p>Real-time electrical monitoring, automated energy auditing, load analysis, fault severity assessment and energy optimisation for industrial facilities.</p></article>
+        <article class="card"><h3>AI, IoT and edge computing</h3><p>Connected sensing and edge-based analytics for responsive monitoring, anomaly detection, predictive maintenance and dependable decision-making.</p></article>
+        <article class="card"><h3>Smart grids and flexibility</h3><p>Demand response, industrial microgrids, battery energy storage and intelligent coordination of energy resources.</p></article>
+        <article class="card"><h3>Digital twins and intelligent control</h3><p>Cyber-physical system models, state-aware monitoring, vehicle digital twins and control architectures for safer, more efficient systems.</p></article>
+      </div>
+    </section>
+    <section id="publications">
+      <div class="section-kicker">Scholarly work</div><h2>Selected publications</h2>
+      <article class="card publication">
+        <h3>An Edge-Based Framework for Automated Electrical Load Auditing, Fault Severity Assessment, and Real-Time Energy Management in SME Industrial Facilities</h3>
+        <div class="meta"><em>International Journal of Energy Research</em> · 2026 · Article 5524900</div>
+        <p>With Suppiah, Ho and Sarimuthu.</p>
+        <a class="doi" href="https://doi.org/10.1155/er/5524900" target="_blank" rel="noopener">https://doi.org/10.1155/er/5524900</a>
+      </article>
+      <article class="card publication">
+        <h3>Low-Cost Dual-Factor Programmable Circuit Breaker for Demand-Response Load Management in Industrial Microgrids</h3>
+        <div class="meta"><em>Electric Power Systems Research</em> · Volume 254 · 2026 · Article 112705</div>
+        <p>With Ho and Sarimuthu.</p>
+        <a class="doi" href="https://doi.org/10.1016/j.epsr.2025.112705" target="_blank" rel="noopener">https://doi.org/10.1016/j.epsr.2025.112705</a>
+      </article>
+      <p class="intro">This is a selected-publications list and will be expanded as additional verified publication details are provided.</p>
+    </section>
+    <section id="projects">
+      <div class="section-kicker">Research & development</div><h2>Research projects</h2>
+      <div class="grid">
+        <article class="card"><h3>IoT-based industrial energy management</h3><p>Research on connected monitoring and real-time energy management architectures for industrial plants, including electrical load auditing and operational insight.</p><div class="tags"><span class="tag">IoT</span><span class="tag">Energy monitoring</span><span class="tag">Industrial systems</span></div></article>
+        <article class="card"><h3>AutoTwin – retrofit vehicle IoT digital twin</h3><p>A retrofit vehicle monitoring concept combining Wi-Fi connectivity, edge processing, environmental sensing, thermal preconditioning and safety-supervised control.</p><div class="tags"><span class="tag">ESP32</span><span class="tag">Edge computing</span><span class="tag">Digital twins</span></div></article>
+        <article class="card"><h3>SCADA-lite industrial monitoring</h3><p>A low-cost monitoring architecture integrating three-phase electrical measurements, environmental sensing and Raspberry Pi-based edge computing for experimental motor monitoring.</p><div class="tags"><span class="tag">ESP32</span><span class="tag">Raspberry Pi</span><span class="tag">Data acquisition</span></div></article>
+        <article class="card"><h3>AI for autonomous industrial energy management</h3><p>Research into cross-layer AI-enabled energy management, including predictive analytics, anomaly detection, optimisation and intelligent control strategies.</p><div class="tags"><span class="tag">Machine learning</span><span class="tag">Optimisation</span><span class="tag">Control</span></div></article>
+      </div>
+    </section>
+    <section id="skills">
+      <div class="section-kicker">Technical focus</div><h2>Technical areas</h2>
+      <div class="card">
+        <div class="tags"><span class="tag">Internet of Things</span><span class="tag">ESP32 / ESP32-CAM</span><span class="tag">Raspberry Pi</span><span class="tag">Embedded sensing</span><span class="tag">Edge computing</span><span class="tag">Electrical energy monitoring</span><span class="tag">Industrial automation</span><span class="tag">Machine learning</span><span class="tag">Predictive maintenance</span><span class="tag">Digital twins</span><span class="tag">Smart grids</span><span class="tag">Demand response</span><span class="tag">Battery energy storage</span><span class="tag">Intelligent control</span></div>
+      </div>
+    </section>
+    <section id="education">
+      <div class="section-kicker">Academic background</div><h2>Education</h2>
+      <div class="card">
+        <h3>PhD Researcher – Electrical and Robotics Engineering</h3><p>Monash University Malaysia</p>
+        <p class="intro">Research: Design and implementation of real-time Internet-of-Things-based energy management for industrial plants.</p>
+        <hr style="border:0;border-top:1px solid var(--line);margin:18px 0" />
+        <h3>B.Eng. – Electrical and Electronics Engineering</h3><p>Federal University Oye-Ekiti, Nigeria · First Class Honours</p>
+      </div>
+    </section>
+    <section id="contact">
+      <div class="contact">
+        <div class="section-kicker">Get in touch</div><h2>Research collaboration & contact</h2>
+        <p>For research discussions, academic collaboration and engineering projects, please contact me by email or connect through LinkedIn.</p>
+        <p><strong>Email:</strong> <a href="mailto:oluwasegun.oladapo@monash.edu" style="color:#f0c99a">oluwasegun.oladapo@monash.edu</a></p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/oladapo-oluwasegun-235a291a5" target="_blank" rel="noopener" style="color:#f0c99a">Oluwasegun Oladapo</a></p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/segtech111" target="_blank" rel="noopener" style="color:#f0c99a">github.com/segtech111</a></p>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 Oluwasegun O. Oladapo · Research & Engineering Portfolio</footer>
 </body>
 </html>
